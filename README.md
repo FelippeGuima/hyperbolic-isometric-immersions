@@ -1,6 +1,6 @@
 # Hyperbolic isometric immersions
 
-Lean 4 formalization accompanying Felippe Soares Guimarães, *A proper real analytic isometric embedding of H² into R⁴ and smooth isometric immersions of Hⁿ into R²ⁿ*. [Manuscript (PDF)](paper/mainv9.pdf).
+A Lean 4 / Mathlib (auto)formalization of the main results of Felippe Guimarães, *A proper real analytic isometric embedding of H² into R⁴ and smooth isometric immersions of Hⁿ into R²ⁿ*. [Manuscript (PDF)](paper/mainv9.pdf).
 
 ## Main results
 
@@ -25,4 +25,4 @@ The solution uses only the standard axioms `propext`, `Classical.choice` and `Qu
 
 ## Author and license
 
-Felippe Soares Guimarães. The Lean formalization is licensed under the [Apache License, Version 2.0](LICENSE). See [CITATION.cff](CITATION.cff) for citation information.
+Felippe Guimarães. The Lean formalization is licensed under the [Apache License, Version 2.0](LICENSE). See [CITATION.cff](CITATION.cff) for citation information.

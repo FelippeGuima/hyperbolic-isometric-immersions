@@ -3,6 +3,6 @@ message: "If you use this formalization, please cite it as below."
 title: "Hyperbolic isometric immersions: Lean formalization"
 authors:
   - family-names: "Guimarães"
-    given-names: "Felippe Soares"
+    given-names: "Felippe"
 license: Apache-2.0
 repository-code: "https://github.com/FelippeGuima/hyperbolic-isometric-immersions"
