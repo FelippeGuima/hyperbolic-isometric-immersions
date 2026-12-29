@@ -1,6 +1,6 @@
 # Hyperbolic isometric immersions
 
-A Lean 4 / Mathlib (auto)formalization of the main results of Felippe Guimarães, *A proper real analytic isometric embedding of H² into R⁴ and smooth isometric immersions of Hⁿ into R²ⁿ*. [Manuscript (PDF)](paper/mainv9.pdf).
+A Lean 4 / Mathlib (auto)formalization of the main results of Felippe Guimarães, *A proper real analytic isometric embedding of H² into R⁴ and smooth isometric immersions of Hⁿ into R²ⁿ*. [arXiv:2612.45043](https://arxiv.org/abs/2612.45043) · [Manuscript (PDF)](paper/mainv9.pdf).
 
 ## Main results
 
